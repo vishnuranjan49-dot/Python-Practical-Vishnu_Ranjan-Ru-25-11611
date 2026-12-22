@@ -16,7 +16,7 @@
 ## Folder Structure
 
 ```
-Python-Practical-YashChoubey-VishnuRanjan/
+Python-Practical-VishnuRanjan/
 ├── README.md
 ├── Unit_1/   Q1_1_number_suite.py, Q1_3_student_gradebook.py
 ├── Unit_2/   Q2_1_retail_billing.py (+ billing_utils.py), Q2_2_functional_toolkit.py
